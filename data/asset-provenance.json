@@ -1,0 +1,62 @@
+{
+  "schema": "kuavo_collection_public_media_v1",
+  "reviewed_on": "2026-12-07",
+  "external_view_type": "recorded_state_reconstruction_not_new_physics_run",
+  "images": [
+    {
+      "path": "assets/task1.jpg",
+      "task": 1,
+      "candidate": "C286",
+      "seed": 2026102900,
+      "source_role": "external_recorded_state_reconstruction",
+      "frame_time_s": 35,
+      "source_video_sha256": "ac3a2915544497fd60af3e9d3016186d1513ada1392fc5b37bf3e5fdf3d1e276",
+      "asset_sha256": "6d8ee12a26e06c28bd98310a37193bc19287c3a619e20710d8425f89443f3841"
+    },
+    {
+      "path": "assets/task2.jpg",
+      "task": 2,
+      "candidate": "C221",
+      "seed": 2026111150,
+      "source_role": "external_recorded_state_reconstruction",
+      "frame_time_s": 36,
+      "source_video_sha256": "22c6681f9d193f31e4cefa7e30a902ee4d0a16a575ea08670cf6d53970ca54b7",
+      "asset_sha256": "b87f33d83727b3f8ea55413243411cf98ec2b0dd12614ec90f4c999669f1d594"
+    },
+    {
+      "path": "assets/task3.jpg",
+      "task": 3,
+      "candidate": "C275",
+      "seed": 2026103108,
+      "source_role": "external_recorded_state_reconstruction",
+      "frame_time_s": 130,
+      "source_video_sha256": "0ee3e3eb787fc60a9fd022690f67c527640802edb6480c81acecded50c0cb989",
+      "asset_sha256": "4d2b42ee09e66acb284ead601180bcc2d24144c5cbdc46dcddb03d8d908f91d1"
+    },
+    {
+      "path": "assets/task4.jpg",
+      "task": 4,
+      "candidate": "C85",
+      "seed": 2026102810,
+      "source_role": "external_recorded_state_reconstruction",
+      "frame_time_s": 110,
+      "source_video_sha256": "2da0bc4ed59670ff3d096c86d364a66443c4c9da9092049a4773b874c33d843d",
+      "asset_sha256": "aadafc21270afd018d605dc35d2f9d858c851834d518363139a76f2c47bac081"
+    }
+  ],
+  "animations": [
+    {
+      "path": "assets/task1-demo.gif",
+      "task": 1,
+      "candidate": "C286",
+      "seed": 2026102900,
+      "source_role": "external_recorded_state_reconstruction",
+      "start_s": 40,
+      "duration_s": 4,
+      "preview_fps": 5,
+      "preview_width": 320,
+      "source_video_sha256": "ac3a2915544497fd60af3e9d3016186d1513ada1392fc5b37bf3e5fdf3d1e276",
+      "asset_sha256": "bdf8f3614cf5891fb9a5d4e3459cd46ba1a664cdde3c570da0130f424044c7cb"
+    }
+  ]
+}

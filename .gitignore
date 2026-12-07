@@ -1,0 +1,11 @@
+# Large experiment data stays in the controlled archive.
+*.bag
+*.bag.active
+*.db3
+*.mcap
+core
+core.*
+.env
+.env.*
+__pycache__/
+*.pyc

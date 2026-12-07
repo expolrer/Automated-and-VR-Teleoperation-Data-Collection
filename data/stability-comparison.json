@@ -1,0 +1,29 @@
+{
+  "schema": "paired_withdrawal_actual_kinematics_public_excerpt",
+  "task": 1,
+  "seed": 2026102900,
+  "seed_role": "tuning_and_paired_regression",
+  "source_receipt": "task1_postaic286_seed2900_20261111_v01/SUCCESS_AND_FIRST_FRAME_VERIFIED.json",
+  "source_receipt_sha256": "00e0e847dcd47898039e44b4e2fd85ac5fa1e7ccb07727eb8adc39ebae87c178",
+  "timebase": "engine_time_seconds",
+  "window_origin": "right_preparation_start_after_left_withdrawal",
+  "unit": "degree_per_engine_second",
+  "candidates": {
+    "C283": {
+      "first100ms_camera_deg_s": 7.798942801694345,
+      "after200ms_camera_deg_s": 5.7039851830947415,
+      "peak_joint_deg_s": 8.193003394830498,
+      "pairs_over2_7": 105,
+      "pairs": 684
+    },
+    "C286": {
+      "first100ms_camera_deg_s": 3.6491856661037887,
+      "after200ms_camera_deg_s": 3.548136840368784,
+      "peak_joint_deg_s": 5.107983404608023,
+      "pairs_over2_7": 23,
+      "pairs": 673
+    }
+  },
+  "first100ms_reduction_percent": 53.20922644398684,
+  "global_stationary_jitter_fixed": false
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "kuavo_collection_public_results_v1",
+  "reviewed_on": "2026-12-07",
+  "experiment_snapshot_through": "2026-11-11",
+  "collection_control_state": "USER_STOPPED_AUTOCOLLECTION",
+  "formal_plan": {
+    "tasks": 4,
+    "seeds_per_task": 50,
+    "planned_episodes": 200,
+    "status": "not_completed",
+    "diagnostic_runs_are_separate": true
+  },
+  "successful_cases": [
+    {
+      "task": 1,
+      "candidate": "C286",
+      "seed": 2026102900,
+      "seed_role": "tuning_and_regression",
+      "official_task_success": true,
+      "stage1": true,
+      "stage2": true,
+      "max_arm_first_frame_error_deg": 0.7280014483757465,
+      "required_topics_20hz_pass": true,
+      "four_videos_independently_decoded": true,
+      "retained_actual_states": 6283,
+      "global_stationary_jitter_fixed": false,
+      "source_receipt": "task1_postaic286_seed2900_20261111_v01/SUCCESS_AND_FIRST_FRAME_VERIFIED.json",
+      "source_receipt_sha256": "00e0e847dcd47898039e44b4e2fd85ac5fa1e7ccb07727eb8adc39ebae87c178"
+    },
+    {
+      "task": 2,
+      "candidate": "C221",
+      "seed": 2026111150,
+      "seed_role": "independent_position_seed",
+      "official_task_success": true,
+      "max_arm_first_frame_error_deg": 0.15208983740777,
+      "required_topics_20hz_pass": true,
+      "four_videos_independently_decoded": true,
+      "retained_actual_states": 7012,
+      "first_approach_z_error_range_mm": [
+        -3.4614130181203073,
+        3.570022967042452
+      ],
+      "source_receipt": "task2_heldout221_seed1150_20261111_v01/SUCCESS_AND_FIRST_FRAME_VERIFIED.json",
+      "source_receipt_sha256": "96aa62da353fedfdf282bffab984b7ab02b800f58ac470af78ea4647e0183002"
+    },
+    {
+      "task": 3,
+      "candidate": "C275",
+      "seed": 2026103108,
+      "seed_role": "tuning_and_regression",
+      "official_task_success": true,
+      "successful_bottles": 3,
+      "max_arm_first_frame_error_deg": 0.5404959905599429,
+      "required_topics_20hz_pass": true,
+      "four_videos_independently_decoded": true,
+      "retained_actual_states": 10284,
+      "final_verified_orientation_error_deg": 0.39998345,
+      "global_stability_status": "pending",
+      "source_receipt": "task3_postaic275_seed3108_20261111_v01/SUCCESS_AND_FIRST_FRAME_VERIFIED.json",
+      "source_receipt_sha256": "5c46801b2c8db386633b5a3e11ed180865dbd4b8049313b3d75049e53b1fd94d"
+    },
+    {
+      "task": 4,
+      "candidate": "C85",
+      "seed": 2026102810,
+      "seed_role": "tuning_and_regression",
+      "official_task_success": true,
+      "max_arm_first_frame_error_deg": 0.7681659231575284,
+      "required_topics_20hz_pass": true,
+      "four_videos_independently_decoded": true,
+      "source_receipt": "task4_initial85_seed2810_20261029_v02/SUCCESS_AND_FIRST_FRAME_VERIFIED.json",
+      "source_receipt_sha256": "9a32ad68e987d6a4e58f84768e932db41f4f9c13429f0e41b706add8d0c27215"
+    }
+  ],
+  "latest_regression": {
+    "task": 1,
+    "candidate": "C288",
+    "seed": 2026102901,
+    "seed_role": "regression_after_first_seed_failure",
+    "official_task_success": false,
+    "left_first_grasp_and_lift_pass": true,
+    "right_phase_executed": false,
+    "failure": "left_horizontal_transport_original_15s_timeout",
+    "max_arm_first_frame_error_deg": 0.6999415306,
+    "required_topics_20hz_pass": true,
+    "final_pad_position_error_mm": 4.777525,
+    "final_orientation_error_deg": 0.9075445,
+    "command_joint_velocity_deg_s": 3.0391077,
+    "phase_velocity_condition_deg_s": 2.7,
+    "source_receipt": "task1_heldout288_seed2901_20261111_v01/FAILURE_DIAGNOSIS.json"
+  }
+}
